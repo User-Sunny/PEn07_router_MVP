@@ -1,0 +1,30 @@
+# Зависимости
+node_modules/
+npm-debug.log*
+
+# Секреты и ключи
+.env
+.env.local
+*.key
+*.pem
+credentials.json
+
+# Локальные данные n8n
+n8n_data/
+.n8n/
+*.sqlite
+*.sqlite3
+*.db
+binaryData/
+
+# Операционная система
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Логи
+*.log
