@@ -23,7 +23,6 @@ MVP-ассистент для классификации обращений кл
 ## Структура проекта
 
 - `workflows/llm-router.json` — экспортированный workflow n8n. Файл **санитизирован**: credential ID заменены на плейсхолдеры (`YOUR_OPENAI_CREDENTIAL_ID`, `YOUR_GIGACHAT_CREDENTIAL_ID`), `instanceId` — на `REDACTED`
-- `docs/` — скриншоты и документация
 - `.gitignore` — защита от утечки секретов и мусора
 
 ## Быстрый старт
